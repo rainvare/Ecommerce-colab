@@ -97,11 +97,7 @@ nlp_features     -- specs extraídas, segmento, sentiment
 - Scatter precio vs RAM coloreado por segmento
 - Histograma de confianza CLIP
 
-![Dashboard](dashboard.png)
 
-**CLIP classification sample:**
-
-![CLIP Sample](clip_sample.png)
 
 ---
 
